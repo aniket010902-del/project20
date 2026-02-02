@@ -1,0 +1,31 @@
+# Terraform System Files
+
+.terraform/
+
+*.tfstate
+
+*.tfstate.backup
+
+.terraform.lock.hcl
+
+
+
+# Secrets and Keys (VERY IMPORTANT)
+
+*.tfvars
+
+*.pem
+
+*.key
+
+id_rsa
+
+private_key.pem
+
+
+
+# Logs and Temp files
+
+crash.log
+
+override.tf
